@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+*.tsbuildinfo
+.demo-data/
+*.db*
+*.sqlite*
+.env*
+*.log
+.pytest_cache/
